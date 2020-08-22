@@ -1,4 +1,4 @@
-The project was created to resemble a system of Booking jobs for Moving Companies since I am currently working in that field. All made to meet requirements for a school project. 
+The project was created to resemble a back end system for Moving Companies since I am currently working in that field. All made to meet requirements for a school project. 
 
 Architecture: 
 Moving - API
@@ -15,7 +15,7 @@ Implementation
 - Search for UseCaseLogs by Actor, Date from and to, and UseCaseName. Search for Customers by their Name and Jobs by Customer Names. With pagination implemented. 
 - Search for Job Reviews by Customer that booked the job
 -Sending E-mail once the user Registered.
-- Using Automapper to map dto objects.
+- Using Automapper to map DTO objects.
 - Upload images for Jobs. 
 - Swagger implemented.
 
